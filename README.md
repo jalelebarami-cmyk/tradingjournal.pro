@@ -1,2 +1,2 @@
-# tradingjournal.pro
+tradingjournal.pro
 OG
