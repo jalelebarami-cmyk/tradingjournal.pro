@@ -1,0 +1,2 @@
+# tradingjournal.pro
+OG
